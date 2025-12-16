@@ -1,0 +1,62 @@
+{
+  "CTk": {
+    "fg_color": ["#0b0f1a", "#0b0f1a"],
+    "text_color": ["#e6e6e6", "#e6e6e6"],
+    "text_color_disabled": ["#6b6f7a", "#6b6f7a"],
+    "hover_color": ["#ff2e88", "#ff2e88"]
+  },
+  "CTkFont": {
+    "family": "Consolas",
+    "size": 13,
+    "weight": "bold"
+  },
+  "CTkButton": {
+    "corner_radius": 10,
+    "fg_color": ["#111827", "#111827"],
+    "fg_color_disabled": ["#283042", "#283042"],
+    "hover_color": ["#00e0ff", "#00e0ff"],
+    "text_color": ["#e6e6e6", "#e6e6e6"],
+    "text_color_disabled": ["#8a90a0", "#8a90a0"],
+    "border_color": ["#ff2e88", "#ff2e88"],
+    "border_width": 2
+  },
+  "CTkEntry": {
+    "corner_radius": 10,
+    "fg_color": ["#0f172a", "#0f172a"],
+    "fg_color_disabled": ["#263042", "#263042"],
+    "text_color": ["#00e0ff", "#00e0ff"],
+    "text_color_disabled": ["#7a8596", "#7a8596"],
+    "placeholder_text_color": ["#ff2e88", "#ff2e88"],
+    "border_color": ["#00e0ff", "#00e0ff"],
+    "border_width": 2
+  },
+  "CTkFrame": {
+    "corner_radius": 14,
+    "fg_color": ["#0b0f1a", "#0b0f1a"],
+    "border_color": ["#1ef1b4", "#1ef1b4"],
+    "border_width": 2
+  },
+  "CTkLabel": {
+    "text_color": ["#e6e6e6", "#e6e6e6"],
+    "text_color_disabled": ["#7b7f8a", "#7b7f8a"]
+  },
+  "CTkScrollbar": {
+    "fg_color": ["#1a2133", "#1a2133"],
+    "button_color": ["#00e0ff", "#00e0ff"],
+    "button_hover_color": ["#ff2e88", "#ff2e88"]
+  },
+  "CTkSwitch": {
+    "fg_color": ["#1a2133", "#1a2133"],
+    "progress_color": ["#00e0ff", "#00e0ff"],
+    "button_color": ["#ff2e88", "#ff2e88"],
+    "text_color": ["#e6e6e6", "#e6e6e6"],
+    "text_color_disabled": ["#7b7f8a", "#7b7f8a"]
+  },
+  "CTkCheckbox": {
+    "fg_color": ["#111827", "#111827"],
+    "hover_color": ["#1ef1b4", "#1ef1b4"],
+    "border_color": ["#ff2e88", "#ff2e88"],
+    "text_color": ["#e6e6e6", "#e6e6e6"],
+    "text_color_disabled": ["#7b7f8a", "#7b7f8a"]
+  }
+}
